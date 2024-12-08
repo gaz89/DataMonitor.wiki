@@ -105,6 +105,4 @@ cd DataMonitor
 python setup.py install
 ```
 
-Running Example Notebooks
-After installation, navigate to the examples directory and launch JupyterLab:
 
