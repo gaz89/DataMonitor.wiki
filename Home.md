@@ -46,7 +46,12 @@ For detailed information about the modules used in **DataMonitor**, visit the [M
 
 ---
 
-## **Data Examples**
+## **Data (Input/Output) Examples**
+To see examples of input and output, visit the [Data (Input/Output) Examples page](./InOut-Examples.md).
+
+---
+
+## **Notebook Examples**
 To see data examples, visit the [Data Examples page](./Data-Examples.md).
 
 ---
